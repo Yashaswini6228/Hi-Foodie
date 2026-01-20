@@ -1,0 +1,243 @@
+.body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    display: flex;
+}
+
+/* content */
+
+.content {
+    margin-left: 250px;
+    flex: 1;
+    padding: 20px;
+}
+
+/* SIDEBAR */
+.menu-items {/* off canvas menu items */
+    color: white;
+    font-size: 10px;
+    margin: 10px;
+}
+.menu-items:hover {
+    background: white;
+    color: #425C2C;
+}
+.menu-items-list{
+    padding-left: 20px;
+  
+}
+
+.offcanvas-body {
+    background-color: #425C2C;
+    width: 150px;
+    height: 200px;
+    padding-left: 0;
+    margin-left: 0;
+}
+
+.sidebar {
+    width: 180px;
+    background: #425C2C;
+    color: white;
+    height: 100vh;
+    position: fixed;
+    left: 0;
+    transition: 0.3s;
+
+}
+
+.sidebar a {
+    font-size: small;
+    height: 30px;
+    display: block;
+    padding: 10px 20px;
+    color: white;
+    text-decoration: none;
+}
+
+.sidebar-bi {
+    font-size: 10px;
+}
+
+.sidebar a:hover {
+    background: white;
+    color: #425C2C;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    color: white;
+    background-color: rgb(66, 92, 44);
+}
+
+.logo {
+    width: 160px;
+    font-size: 25px;
+}
+
+.search {
+    width: 350px;
+    height: 30px;
+    background-color: rgb(66, 92, 44);
+    border-color: white;
+    border-radius: 50px;
+    padding-right: 10px 20px;
+}
+
+.bi {
+    font-size: 20px;
+    color: white;
+}
+
+.loc-btn {
+    width: 200px;
+    color: white;
+    border-color: white;
+}
+
+.loc-bi {
+    font-size: 15px;
+}
+
+.login-btn {
+    width: 100px;
+    border-radius: 20px;
+    border-color: white;
+    background-color: white;
+}
+
+.menu {
+    display: flex;
+    gap: 20px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    margin-right: 20px;
+
+ 
+}
+.menu-items1 {/* off canvas menu items */
+    color: white;
+    margin: 10px;
+    font-size: 15px;
+}
+/* Hamburger icon */
+.hamburger {
+    display: none;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* --- TABLET VIEW --- */
+@media (max-width: 992px) {
+    .logo {
+        width: 120px;
+        font-size: 25px;
+    }
+
+    .menu a {
+        font-size: 16px;
+        margin-right: 15px;
+    }
+
+    .search {
+        width: 300px;
+        font-size: 15px;
+        padding: 8px 15px;
+    }
+
+    .loc-btn {
+        width: 150px;
+        font-size: 10px;
+    }
+
+    .login-btn {
+        width: 80px;
+        font-size: 10px;
+    }
+
+
+    .menu {
+        gap: 15px;
+        font-size: 16px;
+    }
+
+    .content {
+        margin-left: 200px;
+    }
+
+    .sidebar {
+        width: 150px;
+        font-size: small;
+    }
+
+    .content {
+        margin-left: 150px;
+    }
+
+    .gps-bi {
+        font-size: 20px;
+    }
+
+    .hamburger-bi {
+        font-size: 20px;
+    }
+
+}
+
+/* --- MOBILE VIEW --- */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .abcd {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .logo {
+        width: 70px;
+        font-size: 15px;
+    }
+
+    .menu a {
+        font-size: 14px;
+        margin-right: 10px;
+    }
+
+    .search {
+        width: 150px;
+        font-size: 12px;
+        padding: 6px 12px;
+        height: 25px;
+    }
+
+    .menu {
+        display: none;
+        /* hide menu on small screens */
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .sidebar {
+        left: -240px;
+        /* hide sidebar */
+        position: fixed;
+    }
+
+    .content {
+        margin-left: 0;
+    }
+
+    .hamburger {
+        display: block;
+        /* show hamburger */
+    }
+}
